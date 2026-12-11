@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unit 5 · Inventions | Sách bài tập Tiếng Anh 10</title>
+<style>
+:root{color-scheme:light;--ink:#1c3532;--muted:#516962;--brand:#126555;--dark:#0a3d35;--line:#d3e3db;--paper:#fff;--base:#eef5f0}
+*{box-sizing:border-box}body{margin:0;background:var(--base);color:var(--ink);font:16px/1.55 system-ui,sans-serif}html{scroll-padding-top:84px} h1,h2,h3,p{margin:0}button,input,textarea,select{font:inherit}button,select{cursor:pointer}button,a,input,textarea,select{outline-offset:4px}button{border:1px solid var(--line);border-radius:8px;padding:.55rem .8rem;background:white;color:var(--ink);min-height:44px}button:hover:not(:disabled){border-color:var(--brand)}button:disabled{cursor:default;opacity:.72}a{color:var(--brand)}u{text-underline-offset:3px;text-decoration-thickness:2px}small{color:var(--muted)}
+.hero{background:var(--dark);color:white;padding:42px 20px 36px}.hero>div,main,.navinner{max-width:1050px;margin:auto}.hero p{color:#b5e5d2;font-weight:650}.hero h1{font-size:clamp(2.5rem,8vw,5.2rem);line-height:1.05;letter-spacing:-.05em;margin:8px 0}.hero .sub{color:#e5f4eb}
+nav{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--line)}.navinner{display:flex;gap:8px;align-items:center;overflow:auto;padding:8px 14px}.navinner a{white-space:nowrap;padding:8px;text-decoration:none;font-weight:650;border-radius:6px}.navinner a:hover{background:var(--base)}#score{margin-left:auto;white-space:nowrap;background:#e4f3e9;padding:5px 9px;border-radius:5px}
+main{padding:20px 14px 48px}.panel,article{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:clamp(14px,3vw,26px);margin:0 0 15px}.student,.summary-actions{display:flex;align-items:end;gap:10px;flex-wrap:wrap}.student label{flex:1 1 185px;font-weight:650}.student input{display:block;width:100%;margin-top:4px}.jump{display:flex;gap:7px;flex-wrap:wrap;margin-top:8px}.jump a{border:1px solid var(--line);padding:6px 9px;border-radius:6px;text-decoration:none;background:#f9fcfa}.jump a.done{background:#dbf3e8}
+input,select,textarea{padding:.6rem;border-radius:8px;border:1px solid #9bb6aa;background:white;color:var(--ink);min-height:44px;max-width:100%}textarea{display:block;width:100%;resize:vertical}.group{font-size:1.7rem;margin:28px 0 12px}.head{display:flex;gap:10px;align-items:baseline}.tag{background:#e3f1e8;color:var(--dark);font-size:.84rem;border-radius:5px;padding:3px 8px;white-space:nowrap;font-weight:750}.head h3{font-size:1.08rem}.block{background:#f2f7f3;border-radius:8px;padding:12px;margin:12px 0;white-space:pre-line}.block details p,.passage p{margin:.7rem 0}.work{margin-top:12px}.with-passage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:start}.passage{max-height:min(67vh,550px);overflow:auto;margin:0;white-space:pre-line}.question{padding:12px 0;border-bottom:1px solid var(--line)}.question:first-child{padding-top:0}.qtext{font-weight:620;margin-bottom:6px;white-space:pre-line}.options{display:flex;gap:6px;flex-wrap:wrap}.pron-row{display:inline-flex;margin-right:5px}.pron-row button+button{padding-inline:8px}.options button[aria-pressed=true]{background:#dbeee4;border-color:var(--brand)}.options button.correct{background:#d7f0df;border-color:#237c50}.options button.wrong{background:#fbe5df;border-color:#ac574b}.question img{display:block;width:min(100%,260px);height:150px;object-fit:contain;background:#f7faf8;border-radius:6px;margin:0 0 7px}.question input{width:min(100%,32rem)}.answer-row{margin:8px 0;display:flex;gap:6px;flex-wrap:wrap;min-height:48px;padding:5px;background:#f3f7f4;border:1px dashed #98b4a7;border-radius:7px}.answer-row:empty::before{content:'Chạm các từ theo thứ tự';color:var(--muted);padding:5px}.feedback{margin-top:7px;color:var(--dark);white-space:pre-line}.feedback.bad,.alert{color:#9d3c2d}.action{margin-top:13px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}.primary{background:var(--brand);color:white;border-color:var(--brand);font-weight:700}audio{display:block;max-width:100%;margin-top:9px}summary{cursor:pointer;font-weight:700}.tablewrap{overflow:auto;margin-top:8px}table{border-collapse:collapse;width:100%;min-width:510px}td,th{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line)}details+details{margin-top:13px}
+@media(max-width:680px){.with-passage{display:block}.passage{margin-bottom:12px;max-height:38vh}.head{align-items:flex-start}.hero{padding-top:30px}.navinner{padding-inline:8px}.student{gap:8px}}
+
+[hidden]{display:none!important}
+body{user-select:none;-webkit-user-select:none}
+input,textarea{user-select:text;-webkit-user-select:text}
+.gate{max-width:450px;margin:8vh auto;padding:24px}
+.gate form{display:grid;gap:10px;margin-top:12px}
+.gate label{font-weight:650}
+.gate input{width:100%}
+.exercise-menu h3{margin:14px 0 5px}
+.exercise-menu h3:first-child{margin-top:5px}
+.jump button.done{background:#dbf3e8}
+.pane{overflow:auto;scrollbar-gutter:stable;overscroll-behavior:contain;border:1px solid var(--line);border-radius:9px;padding:clamp(8px,2vw,14px);min-width:0;overflow-wrap:anywhere}
+.dual{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.dual .pane{height:clamp(330px,67vh,740px)}
+.dual .pane p,.transcript p{margin:0 0 .8rem}
+.translation{margin-top:14px}
+.translation p{margin:.35rem 0}
+.sentence{padding:8px 0;border-bottom:1px solid var(--line)}
+.vi{color:#285e51}
+.note{margin-top:7px;padding:9px;background:#eff6f0;border-radius:6px}
+.nav-question{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.nav-question select{max-width:100%}
+.tabs{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
+.tabs button[aria-pressed=true]{background:var(--dark);color:white}
+audio{width:min(100%,440px)}
+.pron-row{max-width:100%}
+.qtext{overflow-wrap:anywhere}
+@media(max-width:540px){.dual{gap:6px}.dual .pane{height:66vh;padding:7px}.dual .pane button{padding:6px}.dual .options{display:grid}.dual .pane input{padding:.4rem}.dual .pane audio{min-width:0}.dual .pane .action button{font-size:.87rem}}
+.exercise-image{display:block;max-width:100%;height:auto;margin:1rem auto}.qtext,.feedback .block{white-space:pre-line}.feedback details{margin-top:.5rem}.change-tick{min-height:0;width:1.2rem;height:1.2rem;accent-color:var(--brand)}.question>img{display:block;max-width:100%;width:280px;height:auto;margin:10px 0}</style></head>
+<body>
+<section class="panel gate" id="gate">
+<h1>Unit 5 · Inventions</h1>
+<form id="unlock">
+<label for="password">Mật khẩu vào làm bài</label>
+<input id="password" type="password" inputmode="numeric" autocomplete="off" required>
+<button class="primary">Vào làm bài</button>
+<p id="gate-error" class="alert" role="alert"></p>
+</form></section>
+<div id="workspace" hidden>
+<header class="hero"><div><p>GLOBAL SUCCESS · SÁCH BÀI TẬP TIẾNG ANH 10</p><h1>Inventions</h1><div class="sub">Unit 5 · Lý thuyết, thực hành và kiểm tra</div></div></header>
+<nav aria-label="Các phần của bài"><div class="navinner" id="nav"><strong id="score" aria-live="polite">0 điểm</strong></div></nav>
+<main>
+<section class="panel student" aria-label="Thông tin học sinh">
+<label>Họ và tên <input id="student" autocomplete="name"></label>
+<label>Lớp <input id="classroom"></label>
+<label>Email giáo viên <input id="teacher" type="email" placeholder="Không bắt buộc"></label>
+</section>
+<section class="panel" id="review">
+<details><summary>Từ vựng và cụm từ · <span id="count"></span> mục</summary>
+<div class="tablewrap"><table><thead><tr><th>Từ vựng</th><th>Loại từ</th><th>IPA</th><th>Nghĩa tiếng Việt</th><th>Nghe</th></tr></thead><tbody id="vocab"></tbody></table></div></details>
+<details><summary>Ngữ pháp · Present perfect, gerunds và to-infinitives</summary><div class="block">
+<p><b>Hiện tại hoàn thành</b> dùng <i>have/has + quá khứ phân từ</i>. Dùng <i>since</i> với mốc bắt đầu và <i>for</i> với khoảng thời gian. <i>Just</i> và <i>already</i> thường đặt sau trợ động từ. <i>Yet</i> thường ở cuối câu hỏi hoặc câu phủ định.</p>
+<p><i>We have worked here since 2002.</i> — Chúng tôi làm việc ở đây từ năm 2002. Với mốc quá khứ đã kết thúc như <i>yesterday</i>, dùng quá khứ đơn.</p>
+<p><b>V-ing</b> đứng sau <i>avoid, enjoy, finish</i> hoặc làm chủ ngữ. <i>Avoid charging the device for too long.</i> — Tránh sạc thiết bị quá lâu.</p>
+<p><b>To-infinitive</b> đứng sau <i>want, decide, promise</i> và trong cấu trúc <i>allow/enable + tân ngữ + to V</i>. <i>Computers allow us to store information.</i> — Máy tính cho phép chúng ta lưu trữ thông tin.</p>
+<p><i>Help + tân ngữ</i> đi với <i>V</i> hoặc <i>to V</i>. <i>Like, hate</i> và <i>start</i> có thể đi với <i>V-ing</i> hoặc <i>to V</i>.</p></div></details>
+<details><summary>Phát âm · Trọng âm chính</summary><div class="block"><p>Dấu <b>ˈ</b> trong IPA đứng trước âm tiết được nhấn chính. So sánh <i>Internet</i> /ˈɪntənet/ (âm 1), <i>invention</i> /ɪnˈvenʃən/ (âm 2) và <i>engineer</i> /ˌendʒɪˈnɪə(r)/ (âm 3). Dấu <b>ˌ</b> chỉ trọng âm phụ. Trong bài tập, bấm loa để nghe mẫu phát âm của từng phương án.</p></div></details>
+</section>
+<section class="panel exercise-menu" id="menu"><h2>Chọn exercise</h2><div id="jump"></div></section>
+<div id="lessons"></div>
+<section class="panel" id="results"><h2>Kết quả</h2><p id="totals" aria-live="polite"></p><div class="summary-actions action"><button id="email">Mở email gửi kết quả</button><button id="resetAll">Làm lại tất cả</button></div><p id="status" role="status"></p></section>
+</main></div>
+<script id="unit-data" type="application/json">{"sections": [{"id": "ex1", "label": "Bài 1", "group": "Phát âm", "title": "Choose the word that differs in the position of primary stress.", "items": [{"prompt": "Which word has a different stress pattern?", "answer": "A", "vi": "Internet: mạng Internet. attention: sự chú ý. invention: phát minh. advantage: lợi thế.", "reason": "Internet nhấn âm 1. Ba từ còn lại nhấn âm 2.", "choices": [["A", "Internet"], ["B", "attention"], ["C", "invention"], ["D", "advantage"]], "markup": false}, {"prompt": "Which word has a different stress pattern?", "answer": "C", "vi": "average: trung bình. document: tài liệu. computer: máy tính. everything: mọi thứ.", "reason": "Computer nhấn âm 2. Ba từ còn lại nhấn âm 1.", "choices": [["A", "average"], ["B", "document"], ["C", "computer"], ["D", "everything"]], "markup": false}, {"prompt": "Which word has a different stress pattern?", "answer": "B", "vi": "grandfather: ông. afternoon: buổi chiều. library: thư viện. photograph: bức ảnh.", "reason": "Afternoon nhấn âm 3. Ba từ còn lại nhấn âm 1.", "choices": [["A", "grandfather"], ["B", "afternoon"], ["C", "library"], ["D", "photograph"]], "markup": false}, {"prompt": "Which word has a different stress pattern?", "answer": "B", "vi": "favourite: được yêu thích. tradition: truyền thống. family: gia đình. exercise: bài tập.", "reason": "Tradition nhấn âm 2. Ba từ còn lại nhấn âm 1.", "choices": [["A", "favourite"], ["B", "tradition"], ["C", "family"], ["D", "exercise"]], "markup": false}, {"prompt": "Which word has a different stress pattern?", "answer": "A", "vi": "banana: quả chuối. January: tháng Một. century: thế kỷ. syllable: âm tiết.", "reason": "Banana nhấn âm 2. Ba từ còn lại nhấn âm 1.", "choices": [["A", "banana"], ["B", "January"], ["C", "century"], ["D", "syllable"]], "markup": false}, {"prompt": "Which word has a different stress pattern?", "answer": "D", "vi": "volunteer: tình nguyện viên. engineer: kỹ sư. Vietnamese: tiếng Việt hoặc thuộc Việt Nam. holiday: kỳ nghỉ.", "reason": "Holiday nhấn âm 1. Ba từ còn lại nhấn âm 3.", "choices": [["A", "volunteer"], ["B", "engineer"], ["C", "Vietnamese"], ["D", "holiday"]], "markup": false}, {"prompt": "Which word has a different stress pattern?", "answer": "A", "vi": "opinion: ý kiến. energy: năng lượng. customer: khách hàng. telephone: điện thoại.", "reason": "Opinion nhấn âm 2. Ba từ còn lại nhấn âm 1.", "choices": [["A", "opinion"], ["B", "energy"], ["C", "customer"], ["D", "telephone"]], "markup": false}, {"prompt": "Which word has a different stress pattern?", "answer": "C", "vi": "instrument: nhạc cụ hoặc dụng cụ. confidence: sự tự tin. donation: khoản quyên góp. orphanage: trại trẻ mồ côi.", "reason": "Donation nhấn âm 2. Ba từ còn lại nhấn âm 1.", "choices": [["A", "instrument"], ["B", "confidence"], ["C", "donation"], ["D", "orphanage"]], "markup": false}], "pronounce": true}, {"id": "ex2", "label": "Bài 1", "group": "Từ vựng", "title": "Complete the sentences using the words in the box.", "items": [{"prompt": "Modern ___ nowadays do not have many ___ to look better.", "answer": "smartphones; buttons", "alternatives": [], "vi": "Điện thoại thông minh hiện đại ngày nay có ít nút để trông đẹp hơn.", "reason": "Smartphones là chủ ngữ số nhiều. Many đi với danh từ đếm được số nhiều buttons.", "hint": "Điền tên thiết bị trước, rồi đến bộ phận dùng để bấm.", "blanks": ["smartphones", "buttons"]}, {"prompt": "Some personal ___ are not ___ for outdoor use because they are not portable.", "answer": "computers; suitable", "alternatives": [], "vi": "Một số máy tính cá nhân không phù hợp để sử dụng ngoài trời vì chúng không dễ mang theo.", "reason": "Personal computers là máy tính cá nhân. Suitable for nghĩa là phù hợp với.", "hint": "Sau personal cần danh từ số nhiều. Sau are not cần tính từ.", "blanks": ["computers", "suitable"]}, {"prompt": "The ___ is not working because you haven’t ___ it yet.", "answer": "laptop; charged", "alternatives": [], "vi": "Máy tính xách tay không hoạt động vì bạn chưa sạc pin.", "reason": "Laptop là máy tính xách tay. Sau haven’t dùng quá khứ phân từ charged.", "hint": "Điền tên thiết bị rồi dùng quá khứ phân từ.", "blanks": ["laptop", "charged"]}, {"prompt": "The Internet has become a very ___ learning tool.", "answer": "valuable", "alternatives": [], "vi": "Internet đã trở thành một công cụ học tập rất có giá trị.", "reason": "Valuable là tính từ bổ nghĩa cho learning tool.", "hint": "Cần tính từ chỉ giá trị."}, {"prompt": "He spilled his coffee on his desk and so now there is a ___ on the desk.", "answer": "stain", "alternatives": [], "vi": "Anh ấy làm đổ cà phê trên bàn nên bây giờ trên bàn có một vết bẩn.", "reason": "Stain là vết bẩn. A đi với danh từ đếm được số ít.", "hint": "Cần danh từ chỉ dấu vết do cà phê để lại."}], "bank": "buttons · charged · suitable · valuable · smartphones · laptop · computers · stain"}, {"id": "ex3", "label": "Bài 2", "group": "Từ vựng", "title": "Choose the correct word to complete each sentence.", "items": [{"prompt": "Be careful when using electrical ___.", "answer": "A", "vi": "Hãy cẩn thận khi sử dụng thiết bị điện.", "reason": "Electrical equipment là thiết bị điện. Experiment là thí nghiệm.", "choices": [["A", "equipment"], ["B", "experiment"]], "markup": false}, {"prompt": "Many people do not support ___ on animals.", "answer": "A", "vi": "Nhiều người không ủng hộ các thí nghiệm trên động vật.", "reason": "Experiments on animals là các thí nghiệm trên động vật. Laboratories là phòng thí nghiệm.", "choices": [["A", "experiments"], ["B", "laboratories"]], "markup": false}, {"prompt": "The scientists carry out important research in the ___.", "answer": "A", "vi": "Các nhà khoa học tiến hành nghiên cứu quan trọng trong phòng thí nghiệm.", "reason": "Laboratory chỉ địa điểm tiến hành nghiên cứu. Equipment chỉ thiết bị.", "choices": [["A", "laboratory"], ["B", "equipment"]], "markup": false}, {"prompt": "You should install this ___ on your smartphone. It helps to make your photos more beautiful.", "answer": "B", "vi": "Bạn nên cài phần mềm này trên điện thoại thông minh. Nó giúp ảnh của bạn đẹp hơn.", "reason": "Install software là cài phần mềm. Hardware chỉ các bộ phận vật lý.", "choices": [["A", "hardware"], ["B", "software"]], "markup": false}, {"prompt": "You can store thousands of songs on this ___.", "answer": "B", "vi": "Bạn có thể lưu hàng nghìn bài hát trên thiết bị này.", "reason": "Device chỉ thiết bị có thể lưu dữ liệu. Experiment là thí nghiệm.", "choices": [["A", "experiment"], ["B", "device"]], "markup": false}, {"prompt": "I think this is a ___ problem. The computer screen is broken.", "answer": "A", "vi": "Tôi nghĩ đây là vấn đề phần cứng. Màn hình máy tính bị hỏng.", "reason": "Màn hình là bộ phận vật lý, thuộc hardware.", "choices": [["A", "hardware"], ["B", "software"]], "markup": false}, {"prompt": "A robot vacuum cleaner is a ___ device in your home. It makes housework less tiring.", "answer": "B", "vi": "Robot hút bụi là thiết bị hữu ích trong nhà. Nó giúp việc nhà bớt mệt mỏi.", "reason": "Helpful nghĩa là hữu ích. Helpless nghĩa là bất lực hoặc cần được giúp đỡ.", "choices": [["A", "helpless"], ["B", "helpful"]], "markup": false}, {"prompt": "The uses of ___ intelligence are very diverse.", "answer": "A", "vi": "Các ứng dụng của trí tuệ nhân tạo rất đa dạng.", "reason": "Artificial intelligence là cụm từ cố định chỉ trí tuệ nhân tạo.", "choices": [["A", "Artificial"], ["B", "Robot"]], "markup": false}]}, {"id": "ex4", "label": "Bài 3", "group": "Từ vựng", "title": "Choose the best answers to complete the sentences below.", "items": [{"prompt": "You should ___ the batteries fully before using the smartphones.", "answer": "D", "vi": "Bạn nên sạc đầy pin trước khi sử dụng điện thoại thông minh.", "reason": "Charge the batteries nghĩa là sạc pin.", "choices": [["A", "apply"], ["B", "display"], ["C", "store"], ["D", "charge"]], "markup": false}, {"prompt": "This device ___ people to communicate by using voice commands.", "answer": "A", "vi": "Thiết bị này cho phép mọi người giao tiếp bằng lệnh thoại.", "reason": "Allow + người + to V. Let và make đi với động từ nguyên mẫu không có to trong cấu trúc này.", "choices": [["A", "allows"], ["B", "makes"], ["C", "applies"], ["D", "lets"]], "markup": false}, {"prompt": "___ cars can work with little human control.", "answer": "C", "vi": "Xe tự lái có thể hoạt động với rất ít sự điều khiển của con người.", "reason": "Driverless là tính từ chỉ phương tiện không có người lái.", "choices": [["A", "Driver"], ["B", "Driven"], ["C", "Driverless"], ["D", "Non-driver"]], "markup": false}, {"prompt": "‘___’ means ‘made by humans’.", "answer": "C", "vi": "“Nhân tạo” có nghĩa là “do con người tạo ra”.", "reason": "Artificial nghĩa là nhân tạo.", "choices": [["A", "valuable"], ["B", "useful"], ["C", "artificial"], ["D", "helpful"]], "markup": false}, {"prompt": "___ is not part of a computer.", "answer": "C", "vi": "“Process” nghĩa là “xử lý” trong bài này, không chỉ một bộ phận của máy tính.", "reason": "Hardware, software và RAM đều chỉ thành phần của một hệ thống máy tính. Process ở đây là động từ xử lý.", "choices": [["A", "Hardware"], ["B", "Software"], ["C", "Process"], ["D", "RAM"]], "markup": false}, {"prompt": "This device is not ___ for children.", "answer": "A", "vi": "Thiết bị này không phù hợp với trẻ em.", "reason": "Suitable for nghĩa là phù hợp với.", "choices": [["A", "suitable"], ["B", "valuable"], ["C", "various"], ["D", "artificial"]], "markup": false}, {"prompt": "We do not like ___ on animals.", "answer": "B", "vi": "Chúng tôi không thích các thí nghiệm trên động vật.", "reason": "Experiments on animals là thí nghiệm trên động vật. Experiences là trải nghiệm.", "choices": [["A", "experiences"], ["B", "experiments"], ["C", "exercises"], ["D", "expressions"]], "markup": false}, {"prompt": "They ___ a new camera in the classroom to monitor the activities.", "answer": "B", "vi": "Họ lắp một camera mới trong lớp học để theo dõi các hoạt động.", "reason": "Install a camera nghĩa là lắp đặt camera. Installed là dạng quá khứ.", "choices": [["A", "applied"], ["B", "installed"], ["C", "displayed"], ["D", "stored"]], "markup": false}]}, {"id": "ex5", "label": "Bài 1", "group": "Ngữ pháp", "title": "Choose the best answers to complete the sentences.", "items": [{"prompt": "The door and the window are open. I think someone ___ into our house!", "answer": "C", "vi": "Cửa ra vào và cửa sổ đang mở. Tôi nghĩ ai đó đã đột nhập vào nhà chúng ta!", "reason": "Has broken diễn tả sự việc đã xảy ra và có dấu hiệu thấy được ở hiện tại.", "choices": [["A", "breaks"], ["B", "broke"], ["C", "has broken"], ["D", "will break"]], "markup": false}, {"prompt": "Jane ___ Chinese, but she quitted because it was too difficult.", "answer": "B", "vi": "Jane từng học tiếng Trung nhưng cô ấy đã bỏ vì quá khó.", "reason": "Việc học đã kết thúc trong quá khứ nên dùng studied.", "choices": [["A", "studies"], ["B", "studied"], ["C", "has studied"], ["D", "will study"]], "markup": false}, {"prompt": "Dave ___ Chinese for six years now. He likes it.", "answer": "C", "vi": "Dave đã học tiếng Trung được sáu năm rồi. Anh ấy thích môn này.", "reason": "For six years now diễn tả khoảng thời gian kéo dài đến hiện tại.", "choices": [["A", "studies"], ["B", "studied"], ["C", "has studied"], ["D", "will study"]], "markup": false}, {"prompt": "We have worked here ___ 2002.", "answer": "B", "vi": "Chúng tôi đã làm việc ở đây từ năm 2002.", "reason": "Since đi với mốc thời gian bắt đầu.", "choices": [["A", "for"], ["B", "since"], ["C", "in"], ["D", "to"]], "markup": false}, {"prompt": "The company ___ a new kind of smartphone. It looks fantastic!", "answer": "C", "vi": "Công ty vừa giới thiệu một loại điện thoại thông minh mới. Trông nó thật tuyệt!", "reason": "Dùng has just + quá khứ phân từ để diễn tả hành động vừa xảy ra theo mẫu của bài.", "choices": [["A", "just introduces"], ["B", "just introduced"], ["C", "has just introduced"], ["D", "will just introduce"]], "markup": false}, {"prompt": "Hoa is not coming to class today. She ___ back to her hometown.", "answer": "C", "vi": "Hôm nay Hoa không đến lớp. Cô ấy đã về quê.", "reason": "Has gone cho biết Hoa đã đi và hiện chưa quay lại.", "choices": [["A", "goes"], ["B", "go"], ["C", "has gone"], ["D", "will go"]], "markup": false}, {"prompt": "She has had this smartphone ___ 10 years.", "answer": "A", "vi": "Cô ấy đã có chiếc điện thoại thông minh này được mười năm.", "reason": "For đi với khoảng thời gian, ở đây là 10 years.", "choices": [["A", "for"], ["B", "since"], ["C", "from"], ["D", "in"]], "markup": false}, {"prompt": "This is a delicious cake, but we have ___ had a big dinner and feel very full.", "answer": "B", "vi": "Đây là một chiếc bánh ngon nhưng chúng tôi vừa ăn một bữa tối thịnh soạn và đang rất no.", "reason": "Have just had nghĩa là vừa mới ăn. Just đặt giữa have và had.", "choices": [["A", "only"], ["B", "just"], ["C", "since"], ["D", "for"]], "markup": false}]}, {"id": "ex6", "label": "Bài 2", "group": "Ngữ pháp", "title": "Complete the sentences using the correct forms of the verbs in brackets.", "items": [{"prompt": "Avoid (charge) ___ the device for too long. It may overheat and break down.", "answer": "charging", "alternatives": [], "vi": "Tránh sạc thiết bị quá lâu. Thiết bị có thể quá nóng và hỏng.", "reason": "Avoid + V-ing nghĩa là tránh làm gì.", "hint": "Sau avoid dùng V-ing."}, {"prompt": "It’s very convenient (look) ___ up a new word on a smartphone when learning English.", "answer": "to look", "alternatives": [], "vi": "Tra từ mới trên điện thoại thông minh khi học tiếng Anh rất tiện.", "reason": "It is + tính từ + to V. Look up nghĩa là tra cứu.", "hint": "Dùng dạng có to sau tính từ convenient."}, {"prompt": "Computers allow us (store) ___ a lot of information.", "answer": "to store", "alternatives": [], "vi": "Máy tính cho phép chúng ta lưu trữ nhiều thông tin.", "reason": "Allow + tân ngữ + to V.", "hint": "Chú ý tân ngữ us sau allow."}, {"prompt": "Robots help us (do) ___ difficult or dangerous tasks.", "answer": "do", "alternatives": ["to do"], "vi": "Robot giúp chúng ta thực hiện các công việc khó hoặc nguy hiểm.", "reason": "Help + tân ngữ dùng được với V hoặc to V.", "hint": "Cả hai dạng nguyên mẫu đều có thể dùng với help."}, {"prompt": "(Carry) ___ a laptop around is easy because it is often very light and small.", "answer": "Carrying", "alternatives": ["To carry"], "vi": "Mang theo máy tính xách tay rất dễ vì nó thường nhẹ và nhỏ.", "reason": "Cụm V-ing hoặc to V đều có thể làm chủ ngữ.", "hint": "Động từ đứng ở vị trí chủ ngữ."}, {"prompt": "I decided (give) ___ my old laptop to my younger brother.", "answer": "to give", "alternatives": [], "vi": "Tôi quyết định tặng máy tính xách tay cũ cho em trai.", "reason": "Decide + to V diễn tả quyết định làm gì.", "hint": "Dùng to + V sau decide."}, {"prompt": "Some people hate (use) ___ technology.", "answer": "using", "alternatives": ["to use"], "vi": "Một số người ghét sử dụng công nghệ.", "reason": "Hate có thể đi với V-ing hoặc to V.", "hint": "Hai dạng hợp lệ sau hate."}, {"prompt": "My friends enjoy (learn) ___ English on their smart devices.", "answer": "learning", "alternatives": [], "vi": "Các bạn của tôi thích học tiếng Anh trên thiết bị thông minh của họ.", "reason": "Enjoy + V-ing nghĩa là thích làm gì.", "hint": "Dùng V-ing sau enjoy."}]}, {"id": "ex7", "label": "Bài 3", "group": "Ngữ pháp", "title": "There is a mistake in each sentence. Find and correct it.", "items": [{"prompt": "We lived here since 1990. We all enjoy living in this neighbourhood.", "answer": "have lived", "alternatives": ["We have lived here since 1990.", "We have lived here since 1990. We all enjoy living in this neighbourhood.", "have been living", "We have been living here since 1990. We all enjoy living in this neighbourhood."], "vi": "Chúng tôi đã sống ở đây từ năm 1990. Tất cả chúng tôi đều thích sống trong khu phố này.", "reason": "Since 1990 cho thấy việc sống ở đây bắt đầu trong quá khứ và còn tiếp diễn. Sửa lived thành have lived.", "hint": "Chú ý since + năm. Có thể nhập cụm đã sửa hoặc câu hoàn chỉnh."}, {"prompt": "Have you finished did your homework?", "answer": "doing", "alternatives": ["Have you finished doing your homework?"], "vi": "Bạn đã làm xong bài tập về nhà chưa?", "reason": "Finish đi với V-ing. Sửa did thành doing.", "hint": "Xem dạng động từ sau finished."}, {"prompt": "They want trying the new device because it is very useful.", "answer": "to try", "alternatives": ["They want to try the new device because it is very useful."], "vi": "Họ muốn thử thiết bị mới vì nó rất hữu ích.", "reason": "Want đi với to V. Sửa trying thành to try.", "hint": "Xem dạng động từ sau want."}, {"prompt": "I have used this smartphone during 20 years. It’s old now.", "answer": "for", "alternatives": ["for 20 years", "I have used this smartphone for 20 years.", "I have used this smartphone for 20 years. It’s old now.", "I have used this smartphone for 20 years. It is old now."], "vi": "Tôi đã dùng điện thoại thông minh này được 20 năm. Bây giờ nó đã cũ.", "reason": "For chỉ độ dài của khoảng thời gian. Sửa during thành for.", "hint": "20 years là một khoảng thời gian."}, {"prompt": "We have recent bought a new laptop.", "answer": "recently", "alternatives": ["We have recently bought a new laptop."], "vi": "Chúng tôi mới mua một chiếc máy tính xách tay.", "reason": "Cần trạng từ recently để bổ nghĩa cho hành động mua.", "hint": "Đổi recent sang trạng từ."}, {"prompt": "Design a new invention is not easy.", "answer": "Designing", "alternatives": ["To design", "Designing a new invention is not easy.", "To design a new invention is not easy."], "vi": "Thiết kế một phát minh mới không dễ.", "reason": "Designing hoặc To design có thể đứng đầu cụm làm chủ ngữ.", "hint": "Đổi động từ ở đầu câu thành dạng làm chủ ngữ."}, {"prompt": "I have tried everything but it’s really difficult for remove this stain.", "answer": "to remove", "alternatives": ["to", "I have tried everything but it’s really difficult to remove this stain.", "I have tried everything but it is really difficult to remove this stain."], "vi": "Tôi đã thử mọi cách nhưng rất khó tẩy vết bẩn này.", "reason": "It is difficult + to V. Sửa for remove thành to remove.", "hint": "Dùng dạng nguyên mẫu có to sau difficult."}, {"prompt": "Everyone has met at the meeting yesterday and we had a great discussion.", "answer": "met", "alternatives": ["Everyone met at the meeting yesterday and we had a great discussion."], "vi": "Mọi người đã gặp nhau trong cuộc họp hôm qua và chúng tôi đã có một buổi thảo luận rất hay.", "reason": "Yesterday là mốc quá khứ đã kết thúc. Sửa has met thành met.", "hint": "Xác định thì dựa vào yesterday."}]}, {"id": "ex8", "label": "Bài 1", "group": "Đọc hiểu", "title": "Read the text and choose the best answers.", "items": [{"prompt": "Blank (1)", "answer": "A", "vi": "Máy đọc sách là một thiết bị nhỏ để lưu và đọc văn bản tải từ Internet.", "reason": "Device là danh từ chỉ một thiết bị cụ thể. A small device phù hợp với cách định nghĩa máy đọc sách.", "choices": [["A", "device"], ["B", "hardware"], ["C", "software"], ["D", "vehicle"]], "markup": false, "evidence": ["Chỗ trống (1)", "An e-reader is a small device on which you can store and read texts downloaded from the Internet.", "Máy đọc sách là một thiết bị nhỏ để lưu và đọc văn bản tải từ Internet."]}, {"prompt": "Blank (2)", "answer": "C", "vi": "So với sách in, máy đọc sách thường tiện lợi hơn vì lưu được hàng nghìn cuốn mà chỉ nặng bằng một cuốn.", "reason": "Lưu nhiều sách với trọng lượng nhỏ là sự tiện lợi. More convenient là dạng so sánh hơn.", "choices": [["A", "expensive"], ["B", "inexpensive"], ["C", "convenient"], ["D", "inconvenient"]], "markup": false, "evidence": ["Chỗ trống (2)", "Compared with printed books, e-readers are often more convenient because an e-reader allows us to store thousands of books while it is only as heavy as a single book.", "So với sách in, máy đọc sách thường tiện lợi hơn vì lưu được hàng nghìn cuốn mà chỉ nặng bằng một cuốn."]}, {"prompt": "Blank (3)", "answer": "D", "vi": "Ngoài ra, máy đọc sách có nhiều tính năng hữu ích mà sách in không có.", "reason": "Phép so sánh trong đoạn là giữa máy đọc sách và sách in.", "choices": [["A", "smartphone"], ["B", "laptop"], ["C", "computer"], ["D", "printed book"]], "markup": false, "evidence": ["Chỗ trống (3)", "Besides, it has a lot of useful features that a printed book does not have.", "Ngoài ra, máy đọc sách có nhiều tính năng hữu ích mà sách in không có."]}, {"prompt": "Blank (4)", "answer": "B", "vi": "Mãi đến khi mọi người quan tâm đến sách điện tử, máy đọc sách mới trở nên phổ biến trên thế giới.", "reason": "Become popular là trở nên phổ biến. Around the world cho thấy phạm vi sử dụng rộng.", "choices": [["A", "convenient"], ["B", "popular"], ["C", "helpful"], ["D", "cheap"]], "markup": false, "evidence": ["Chỗ trống (4)", "However, it was not until people became interested in e-books that e-readers became popular around the world.", "Mãi đến khi mọi người quan tâm đến sách điện tử, máy đọc sách mới trở nên phổ biến trên thế giới."]}, {"prompt": "Blank (5)", "answer": "B", "vi": "Mặc dù máy đọc sách ít phổ biến hơn từ khi máy tính bảng và điện thoại thông minh xuất hiện, nhiều người yêu sách vẫn dùng chúng.", "reason": "Although nối hai ý tương phản. Từ still báo hiệu việc sử dụng vẫn tiếp tục.", "choices": [["A", "Because"], ["B", "Although"], ["C", "When"], ["D", "Until"]], "markup": false, "evidence": ["Chỗ trống (5)", "Although e-readers have become less popular since tablets and smartphones were introduced, they are still used by many book lovers today.", "Mặc dù máy đọc sách ít phổ biến hơn từ khi máy tính bảng và điện thoại thông minh xuất hiện, nhiều người yêu sách vẫn dùng chúng."]}], "passage": true, "passageHTML": ["<strong>E-READERS<\/strong><br>An e-reader is a small (1) ___ on which you can store and read texts downloaded from the Internet. Compared with printed books, e-readers are often more (2) ___ because an e-reader allows us to store thousands of books while it is only as heavy as a single book. Besides, it has a lot of useful features that a (3) ___ does not have.", "The first e-reader was introduced by a small company in 1999. However, it was not until people became interested in e-books that e-readers became (4) ___ around the world. In 2007, Amazon created Kindle, a famous e-reader which has been widely used since then. (5) ___ e-readers have become less popular since tablets and smartphones were introduced, they are still used by many book lovers today."], "bilingual": [[["An e-reader is a small (1) ___ on which you can store and read texts downloaded from the Internet.", "Máy đọc sách là một (1) ___ nhỏ có thể lưu trữ và đọc văn bản tải từ Internet."], ["Compared with printed books, e-readers are often more (2) ___ because an e-reader allows us to store thousands of books while it is only as heavy as a single book.", "So với sách in, máy đọc sách thường (2) ___ hơn vì có thể lưu hàng nghìn cuốn mà chỉ nặng bằng một cuốn."], ["Besides, it has a lot of useful features that a (3) ___ does not have.", "Ngoài ra, máy còn có nhiều tính năng hữu ích mà một (3) ___ không có."]], [["The first e-reader was introduced by a small company in 1999.", "Máy đọc sách đầu tiên được một công ty nhỏ giới thiệu năm 1999."], ["However, it was not until people became interested in e-books that e-readers became (4) ___ around the world.", "Tuy nhiên, phải đến khi mọi người quan tâm đến sách điện tử thì máy đọc sách mới trở nên (4) ___ trên thế giới."], ["In 2007, Amazon created Kindle, a famous e-reader which has been widely used since then.", "Năm 2007, Amazon tạo ra Kindle, một máy đọc sách nổi tiếng được sử dụng rộng rãi từ đó."], ["(5) ___ e-readers have become less popular since tablets and smartphones were introduced, they are still used by many book lovers today.", "(5) ___ máy đọc sách đã ít phổ biến hơn kể từ khi máy tính bảng và điện thoại thông minh ra đời, nhiều người yêu sách vẫn sử dụng chúng."]]]}, {"id": "ex9", "label": "Bài 2", "group": "Đọc hiểu", "title": "Read the text and complete each sentence below with ONE word from the text.", "items": [{"prompt": "Another name for driverless cars is ___ cars.", "answer": "self-driving", "alternatives": ["self driving"], "vi": "Tên gọi khác của xe không người lái là xe tự lái.", "reason": "Also known as giới thiệu một tên gọi khác.", "markup": false, "evidence": ["Đoạn 1", "A driverless car, also known as a self-driving car, is a vehicle which can move safely with little or no human control.", "Xe không người lái, còn gọi là xe tự lái, là phương tiện có thể di chuyển an toàn với rất ít hoặc không cần sự điều khiển của con người."]}, {"prompt": "___ on driverless cars allow them to avoid objects that block their way.", "answer": "sensors", "alternatives": [], "vi": "Cảm biến trên xe tự lái giúp xe tránh các vật cản.", "reason": "Cảm biến thu thập thông tin về vật thể trên đường đi.", "markup": false, "evidence": ["Đoạn 1", "These sensors help collect information about objects in their way and the best route to follow.", "Các cảm biến thu thập thông tin về vật thể trên đường và tuyến đường tốt nhất để đi."]}, {"prompt": "Driverless cars can help ___ people get around.", "answer": "disabled", "alternatives": [], "vi": "Xe tự lái có thể giúp người khuyết tật đi lại.", "reason": "Disabled people là cụm từ được nêu trực tiếp trong bài.", "markup": false, "evidence": ["Đoạn 1", "They also allow disabled people to control and travel around more easily.", "Chúng cũng giúp người khuyết tật điều khiển xe và đi lại dễ dàng hơn."]}, {"prompt": "The word <u>they<\/u> in paragraph 1 refers to ___.", "answer": "driverless cars", "alternatives": ["self-driving cars", "self driving cars"], "vi": "Từ “they” ở đoạn 1 chỉ những chiếc xe không người lái.", "reason": "Chủ thể số nhiều được nhắc tới ngay trước đại từ là driverless cars. Đáp án này gồm hai từ theo lời giải.", "markup": true, "evidence": ["Đoạn 1", "Many believe that driverless cars can help reduce the number of accidents on the roads. They also allow disabled people to control and travel around more easily.", "Nhiều người tin xe tự lái có thể giúp giảm số vụ tai nạn trên đường. Chúng cũng giúp người khuyết tật điều khiển xe và đi lại dễ dàng hơn."]}, {"prompt": "The technology behind driverless cars is still in ___.", "answer": "development", "alternatives": [], "vi": "Công nghệ đằng sau xe tự lái vẫn đang trong quá trình phát triển.", "reason": "In development nghĩa là đang được phát triển.", "markup": false, "evidence": ["Đoạn 2", "Driverless cars are still in development in many countries and only some of them have been used on the road.", "Xe tự lái vẫn đang được phát triển ở nhiều quốc gia và mới có một số xe được đưa vào sử dụng trên đường."]}, {"prompt": "Driverless rides were offered to the public for the first time in ___ in 2020.", "answer": "Arizona", "alternatives": ["the USA", "USA", "the United States", "Arizona, the USA"], "vi": "Các chuyến xe không người lái được cung cấp cho công chúng lần đầu tại Arizona, Hoa Kỳ, vào năm 2020.", "reason": "Đoạn văn nêu địa điểm cụ thể là Arizona, thuộc Hoa Kỳ. Đáp án tài liệu chấp nhận Arizona hoặc the USA.", "markup": false, "evidence": ["Đoạn 2", "(A) For example, Waymo was the first company to offer driverless taxi rides to the general public in Arizona, the USA, in 2020.", "Ví dụ, Waymo là công ty đầu tiên cung cấp dịch vụ taxi không người lái cho công chúng ở Arizona, Hoa Kỳ, vào năm 2020."]}, {"prompt": "The development of driverless cars has met certain ___.", "answer": "challenges", "alternatives": [], "vi": "Sự phát triển của xe tự lái đã gặp một số thách thức.", "reason": "Challenges nghĩa là những khó khăn cần vượt qua.", "markup": false, "evidence": ["Đoạn 2", "(B) However, there are some challenges for the development of driverless cars.", "Tuy nhiên, vẫn có một số thách thức đối với sự phát triển của xe tự lái."]}, {"prompt": "There is concern about ___ when different types of cars are on the roads.", "answer": "safety", "alternatives": [], "vi": "Có lo ngại về sự an toàn khi nhiều loại xe cùng lưu thông.", "reason": "Từ safety xuất hiện ngay sau worried about.", "markup": false, "evidence": ["Đoạn 2", "(C) Many people are worried about safety, especially when there can be both driverless and manned cars on the roads.", "Nhiều người lo ngại về an toàn, đặc biệt khi xe tự lái và xe có người lái có thể cùng lưu thông."]}, {"prompt": "As driverless cars are getting more popular, more people may become ___.", "answer": "unemployed", "alternatives": [], "vi": "Khi xe tự lái phổ biến hơn, nhiều người có thể mất việc.", "reason": "Unemployed nghĩa là thất nghiệp và liên hệ trực tiếp với job losses.", "markup": false, "evidence": ["Đoạn 2", "(D) Others also raise their concern about job losses, as a large number of drivers may become unemployed in the future due to the rising popularity of driverless cars.", "Những người khác lo về mất việc vì nhiều tài xế có thể thất nghiệp trong tương lai khi xe tự lái ngày càng phổ biến."]}, {"prompt": "The following sentence ‘This shows that the technology has already been tested in real-life situations.’ best fits in ___.", "answer": "B", "alternatives": [], "vi": "Câu “Điều này cho thấy công nghệ đã được thử nghiệm trong tình huống thực tế” phù hợp nhất ở vị trí B.", "reason": "This trỏ về ví dụ Waymo đã cung cấp dịch vụ taxi cho công chúng. Câu cần chèn hoàn tất ví dụ trước khi However chuyển sang các thách thức.", "markup": false, "evidence": ["Đoạn 2", "(A) For example, Waymo was the first company to offer driverless taxi rides to the general public in Arizona, the USA, in 2020. This was considered an important step in bringing self-driving technology closer to everyday life.", "Ví dụ, Waymo là công ty đầu tiên cung cấp dịch vụ taxi không người lái cho công chúng ở Arizona, Hoa Kỳ, vào năm 2020. Đây được xem là bước quan trọng trong việc đưa công nghệ tự lái đến gần hơn với đời sống hằng ngày."], "choices": [["A", "(A)"], ["B", "(B)"], ["C", "(C)"], ["D", "(D)"]]}], "passage": true, "passageHTML": ["<strong>DRIVERLESS CARS<\/strong><br>A driverless car, also known as a self-driving car, is a vehicle which can move safely with little or no human control. It uses advanced technology to perform tasks that are normally carried out by a human driver. To be able to do so, a driverless car often relies on a lot of sensors. These sensors help collect information about objects in their way and the best route to follow. Many believe that driverless cars can help reduce the number of accidents on the roads. <strong>They<\/strong> also allow disabled people to control and travel around more easily.", "Driverless cars are still in development in many countries and only some of them have been used on the road. Although the technology has made great progress, it has not yet become common in most parts of the world. <strong>(A)<\/strong> For example, Waymo was the first company to offer driverless taxi rides to the general public in Arizona, the USA, in 2020. This was considered an important step in bringing self-driving technology closer to everyday life. <strong>(B)<\/strong> However, there are some challenges for the development of driverless cars. <strong>(C)<\/strong> Many people are worried about safety, especially when there can be both driverless and manned cars on the roads. <strong>(D)<\/strong> Others also raise their concern about job losses, as a large number of drivers may become unemployed in the future due to the rising popularity of driverless cars."], "bilingual": [[["A driverless car, also known as a self-driving car, is a vehicle which can move safely with little or no human control.", "Xe không người lái, còn gọi là xe tự lái, là phương tiện có thể di chuyển an toàn với rất ít hoặc không cần sự điều khiển của con người."], ["It uses advanced technology to perform tasks that are normally carried out by a human driver.", "Nó dùng công nghệ tiên tiến để thực hiện những nhiệm vụ thường do tài xế đảm nhiệm."], ["To be able to do so, a driverless car often relies on a lot of sensors.", "Để làm được điều đó, xe tự lái thường dựa vào rất nhiều cảm biến."], ["These sensors help collect information about objects in their way and the best route to follow.", "Các cảm biến thu thập thông tin về vật thể trên đường và tuyến đường tốt nhất để đi."], ["Many believe that driverless cars can help reduce the number of accidents on the roads.", "Nhiều người tin xe tự lái có thể giúp giảm số vụ tai nạn trên đường."], ["They also allow disabled people to control and travel around more easily.", "Chúng cũng giúp người khuyết tật điều khiển xe và đi lại dễ dàng hơn."]], [["Driverless cars are still in development in many countries and only some of them have been used on the road.", "Xe tự lái vẫn đang được phát triển ở nhiều quốc gia và mới có một số xe được đưa vào sử dụng trên đường."], ["Although the technology has made great progress, it has not yet become common in most parts of the world.", "Dù công nghệ đã tiến bộ đáng kể, nó vẫn chưa phổ biến ở phần lớn các khu vực trên thế giới."], ["(A) For example, Waymo was the first company to offer driverless taxi rides to the general public in Arizona, the USA, in 2020.", "(A) Ví dụ, Waymo là công ty đầu tiên cung cấp dịch vụ taxi không người lái cho công chúng ở Arizona, Hoa Kỳ, vào năm 2020."], ["This was considered an important step in bringing self-driving technology closer to everyday life.", "Đây được xem là bước quan trọng trong việc đưa công nghệ tự lái đến gần hơn với đời sống hằng ngày."], ["(B) However, there are some challenges for the development of driverless cars.", "(B) Tuy nhiên, vẫn có một số thách thức đối với sự phát triển của xe tự lái."], ["(C) Many people are worried about safety, especially when there can be both driverless and manned cars on the roads.", "(C) Nhiều người lo ngại về an toàn, đặc biệt khi xe tự lái và xe có người lái có thể cùng lưu thông."], ["(D) Others also raise their concern about job losses, as a large number of drivers may become unemployed in the future due to the rising popularity of driverless cars.", "(D) Những người khác lo về mất việc vì nhiều tài xế có thể thất nghiệp trong tương lai khi xe tự lái ngày càng phổ biến."]]]}, {"id": "ex10", "label": "Bài 1", "group": "Nói", "title": "Complete the conversations by circling the best answers. Then practise reading them.", "items": [{"prompt": "Customer: I’m looking for a new smartphone. Do you have new models?\nShop assistant: Of course, but can you ___ about your needs first?", "answer": "D", "vi": "Khách: Tôi đang tìm điện thoại thông minh mới. Cửa hàng có mẫu mới không? Nhân viên: Dĩ nhiên, nhưng trước hết bạn có thể cho tôi biết nhu cầu của bạn không?", "reason": "Let me know là cách tự nhiên để nói “cho tôi biết”. Let + tân ngữ + động từ nguyên mẫu.", "choices": [["A", "help me know"], ["B", "show me know"], ["C", "make me know"], ["D", "let me know"]], "markup": false}, {"prompt": "Shop assistant: We have a lot of smartphones here. Please take a look.\nCustomer: Hmm... It’s hard to choose. ___ one for me?", "answer": "B", "vi": "Nhân viên: Chúng tôi có nhiều điện thoại thông minh ở đây. Mời bạn xem qua. Khách: Ừm, thật khó chọn. Bạn có thể gợi ý cho tôi một chiếc không?", "reason": "Recommend one for me là nhờ người khác gợi ý một sản phẩm phù hợp.", "choices": [["A", "Can you advise"], ["B", "Can you recommend"], ["C", "Can you give"], ["D", "Can you tell"]], "markup": false}, {"prompt": "Customer: Can you show me how to use this smartphone?\nShop assistant: ___", "answer": "B", "vi": "Khách: Bạn có thể chỉ tôi cách dùng chiếc điện thoại thông minh này không? Nhân viên: Chắc chắn rồi.", "reason": "Certainly là lời đồng ý lịch sự khi đáp lại một yêu cầu.", "choices": [["A", "Completely"], ["B", "Certainly"], ["C", "Possibly"], ["D", "Surely"]], "markup": false}, {"prompt": "Customer: Thank you for your help.\nShop assistant: No problem. ___ ask me if you need further information.", "answer": "A", "vi": "Khách: Cảm ơn bạn đã giúp đỡ. Nhân viên: Không có gì. Cứ hỏi tôi nếu bạn cần thêm thông tin.", "reason": "Feel free to + V là cách nói lịch sự để mời ai đó làm việc gì mà không cần ngại.", "choices": [["A", "Feel free to"], ["B", "Feel happy to"], ["C", "Feel fine to"], ["D", "Feel excited to"]], "markup": false}]}, {"id": "ex11", "label": "Bài 2", "group": "Nói", "title": "Talk about touchscreens. Use the outline and suggested ideas below.", "items": [{"prompt": "<b>Introduction<\/b><br>What is it? Think of smartphones, laptops and tablets.<br><b>Development<\/b><br>What are its uses? Give examples. Think about interacting with devices, reducing the number of buttons and improving their appearance. Add your own ideas.<br>Have you ever used a touchscreen? When, where, how and how often do you use it?<br>How important is it to our lives? Do you like using it?", "sample": "A touchscreen lets you control a device by touching the display. We use touchscreens on smartphones, tablets and some laptops. For example, I tap my phone to open a dictionary and swipe to turn the pages of an e-book. Touchscreens can reduce the number of physical buttons and give a device a simpler design. I use one every day, especially when I study English or message my friends. I like touchscreens because they make everyday tasks quicker, although I still prefer a keyboard for long essays.", "answer": null, "markup": true, "wordcount": false}], "open": true}, {"id": "ex12", "label": "Bài 1", "group": "Viết", "title": "Rewrite the sentences without changing their meanings.", "items": [{"prompt": "Ms Hoa started teaching English in 2000.\n→ Ms Hoa has …", "answer": "Ms Hoa has taught English since 2000.", "alternatives": ["Ms Hoa has been teaching English since 2000."], "vi": "Cô Hoa đã dạy tiếng Anh từ năm 2000.", "reason": "Dùng hiện tại hoàn thành với since + mốc bắt đầu. Hiện tại hoàn thành tiếp diễn cũng phù hợp.", "hint": "Dùng has + quá khứ phân từ, hoặc has been + V-ing.", "prefix": "Ms Hoa has"}, {"prompt": "Learning Japanese is very difficult but interesting.\n→ It is …", "answer": "It is very difficult but interesting to learn Japanese.", "alternatives": ["It’s very difficult but interesting to learn Japanese."], "vi": "Học tiếng Nhật rất khó nhưng thú vị.", "reason": "Chuyển chủ ngữ V-ing sang cấu trúc It is + tính từ + to V.", "hint": "Dùng it làm chủ ngữ giả.", "prefix": "It is"}, {"prompt": "3D printing is used to make three-dimensional objects.\n→ 3D printing allows …", "answer": "3D printing allows us to make three-dimensional objects.", "alternatives": ["3D printing allows people to make three-dimensional objects."], "vi": "In 3D cho phép chúng ta tạo vật thể ba chiều.", "reason": "Allow + tân ngữ + to V.", "hint": "Sau allows cần người thực hiện hành động và to V.", "prefix": "3D printing allows"}, {"prompt": "Driverless cars can help reduce road traffic accidents.\n→ Driverless cars can be useful …", "answer": "Driverless cars can be useful for reducing road traffic accidents.", "alternatives": ["Driverless cars can be useful in reducing road traffic accidents."], "vi": "Xe tự lái có thể hữu ích trong việc giảm tai nạn giao thông đường bộ.", "reason": "Useful for hoặc useful in + V-ing diễn tả công dụng.", "hint": "Dùng for hoặc in trước V-ing.", "prefix": "Driverless cars can be useful"}, {"prompt": "We should not leave the door open at night.\n→ We should avoid …", "answer": "We should avoid leaving the door open at night.", "alternatives": ["We should avoid opening the door at night."], "vi": "Chúng ta nên tránh để cửa mở vào ban đêm.", "reason": "Avoid + V-ing. Leaving the door open giữ sát nghĩa câu gốc. Tài liệu cũng chấp nhận opening the door.", "hint": "Sau avoid dùng V-ing.", "prefix": "We should avoid"}, {"prompt": "The Internet helps us communicate easily among other things.\n→ Easy communication is one of …", "answer": "Easy communication is one of the benefits of the Internet.", "alternatives": ["Easy communication is one of the advantages of the Internet.", "Easy communication is one of the many benefits of the Internet.", "Easy communication is one of the many advantages of the Internet."], "vi": "Giao tiếp dễ dàng là một trong những lợi ích của Internet.", "reason": "One of the + danh từ số nhiều. Benefits hoặc advantages đều dùng được.", "hint": "Dùng danh từ số nhiều sau one of the.", "prefix": "Easy communication is one of"}, {"prompt": "We can exchange information conveniently thanks to the invention of the email.\n→ The invention of the email enables …", "answer": "The invention of the email enables us to exchange information conveniently.", "alternatives": ["The invention of email enables us to exchange information conveniently."], "vi": "Việc phát minh ra email cho phép chúng ta trao đổi thông tin thuận tiện.", "reason": "Enable + tân ngữ + to V diễn tả tạo điều kiện cho ai làm gì.", "hint": "Sau enables dùng tân ngữ + to V.", "prefix": "The invention of the email enables"}, {"prompt": "3D printing helps reduce production costs.\n→ 3D printing is used …", "answer": "3D printing is used to reduce production costs.", "alternatives": ["3D printing is used for reducing production costs.", "3D printing is used in the reduction of production costs."], "vi": "In 3D được dùng để giảm chi phí sản xuất.", "reason": "To V, for + V-ing và in + cụm danh từ đều có thể nêu công dụng trong câu này.", "hint": "Có thể dùng is used to + động từ nguyên mẫu.", "prefix": "3D printing is used"}]}, {"id": "ex13", "label": "Bài 2", "group": "Viết", "title": "Use the words and phrases to make meaningful sentences. Change verb forms where necessary.", "items": [{"prompt": "It / just / rain. The roads / still / wet / now.", "answer": "It has just rained. The roads are still wet now.", "alternatives": ["It’s just rained. The roads are still wet now."], "vi": "Trời vừa mưa. Các con đường bây giờ vẫn còn ướt.", "reason": "Has just rained diễn tả việc vừa xảy ra. Roads số nhiều đi với are.", "hint": "Dùng hiện tại hoàn thành cho trận mưa."}, {"prompt": "It / late / now. How long / you / wait?", "answer": "It is late now. How long have you waited?", "alternatives": ["It is late now. How long have you been waiting?", "It’s late now. How long have you waited?", "It’s late now. How long have you been waiting?"], "vi": "Bây giờ đã muộn rồi. Bạn đã đợi bao lâu?", "reason": "How long dùng với hiện tại hoàn thành hoặc hiện tại hoàn thành tiếp diễn trong ngữ cảnh này.", "hint": "Đảo have lên trước you trong câu hỏi."}, {"prompt": "Stay / up late / not good / your health.", "answer": "Staying up late is not good for your health.", "alternatives": ["To stay up late is not good for your health.", "Staying up late isn’t good for your health.", "To stay up late isn’t good for your health."], "vi": "Thức khuya không tốt cho sức khỏe của bạn.", "reason": "Dùng V-ing hoặc to V làm chủ ngữ. Good for nghĩa là tốt cho.", "hint": "Cần một cụm làm chủ ngữ và giới từ sau good."}, {"prompt": "Everyone / my class / like / learn / English.", "answer": "Everyone in my class likes learning English.", "alternatives": ["Everyone in my class likes to learn English."], "vi": "Mọi người trong lớp tôi đều thích học tiếng Anh.", "reason": "Everyone là chủ ngữ số ít nên dùng likes. Like đi với V-ing hoặc to V.", "hint": "Thêm giới từ trước my class và chia like theo everyone."}, {"prompt": "It / difficult / learn / Chinese / well.", "answer": "It is difficult to learn Chinese well.", "alternatives": ["It’s difficult to learn Chinese well."], "vi": "Học tốt tiếng Trung rất khó.", "reason": "Dùng cấu trúc It is + tính từ + to V. Well bổ nghĩa cho learn.", "hint": "Dùng it làm chủ ngữ giả."}, {"prompt": "Nam / already / do / his homework. He / watch / football / TV / now.", "answer": "Nam has already done his homework. He is watching football on TV now.", "alternatives": ["Nam has already done his homework. He’s watching football on TV now."], "vi": "Nam đã làm xong bài tập về nhà. Bây giờ cậu ấy đang xem bóng đá trên TV.", "reason": "Already phù hợp với has + quá khứ phân từ done. Hành động đang diễn ra dùng is watching.", "hint": "Dùng hiện tại hoàn thành ở câu đầu và hiện tại tiếp diễn ở câu sau."}, {"prompt": "This software / enable / more people / study / online / since / its invention.", "answer": "This software has enabled more people to study online since its invention.", "alternatives": [], "vi": "Phần mềm này đã giúp nhiều người học trực tuyến hơn kể từ khi được phát minh.", "reason": "Since its invention nối mốc quá khứ với hiện tại. Enable + người + to V.", "hint": "Dùng has + quá khứ phân từ và thêm to trước study."}, {"prompt": "We / try / solve / puzzle / an hour / but / we / not find the answer yet.", "answer": "We have tried to solve the puzzle for an hour but we haven’t found the answer yet.", "alternatives": ["We have tried to solve the puzzle for an hour but we haven’t found the answer yet.", "We have tried to solve the puzzle for an hour but we have not found the answer yet.", "We have tried to solve this puzzle for an hour but we haven’t found the answer yet.", "We have tried to solve this puzzle for an hour but we have not found the answer yet.", "We have been trying to solve the puzzle for an hour but we haven’t found the answer yet.", "We have been trying to solve the puzzle for an hour but we have not found the answer yet.", "We have been trying to solve this puzzle for an hour but we haven’t found the answer yet.", "We have been trying to solve this puzzle for an hour but we have not found the answer yet."], "vi": "Chúng tôi đã cố giải câu đố suốt một giờ nhưng vẫn chưa tìm ra đáp án.", "reason": "For đi với khoảng thời gian. Have tried hoặc have been trying đều phù hợp. Yet đứng cuối câu phủ định ở hiện tại hoàn thành.", "hint": "Dùng for + khoảng thời gian và hiện tại hoàn thành phủ định ở vế sau."}]}, {"id": "ex14", "label": "Bài 3", "group": "Viết", "title": "Write about this topic (120–150 words). Use the suggested questions below to help you.", "items": [{"prompt": "Think of and write about an invention which could be useful for everyone in your family. The invention could be imaginary.<br>• What is the invention?<br>• What are its benefits? Give some explanation and/or examples.<br>• How important or useful is it, or will it be, for your family?", "sample": "I would like to invent a smart kitchen cupboard for my family. It would keep track of the food we have and remind us to use items before they go bad. For example, if we had tomatoes and eggs left, it could suggest an omelette and show us a simple recipe. It could also create a shopping list that everyone could check on their phones, so my parents would not buy things we already had. My younger sister could use its voice controls to find healthy snacks after school. The cupboard would save us time, reduce food waste and make cooking together easier. It would be especially useful on busy weekdays, when nobody has much time to plan dinner. I think it would help everyone share the work at home.", "answer": null, "markup": true, "wordcount": true}], "open": true}], "vocab": [["invention", "n", "/ɪnˈvenʃən/", "phát minh"], ["invent", "v", "/ɪnˈvent/", "phát minh"], ["inventor", "n", "/ɪnˈventə(r)/", "nhà phát minh"], ["smartphone", "n", "/ˈsmɑːtfəʊn/", "điện thoại thông minh"], ["button", "n", "/ˈbʌtən/", "nút bấm"], ["charge", "v", "/tʃɑːdʒ/", "sạc điện"], ["battery", "n", "/ˈbætəri/", "pin"], ["suitable", "adj", "/ˈsuːtəbəl/", "phù hợp"], ["valuable", "adj", "/ˈvæljuəbəl/", "có giá trị"], ["laptop", "n", "/ˈlæptɒp/", "máy tính xách tay"], ["computer", "n", "/kəmˈpjuːtə(r)/", "máy tính"], ["portable", "adj", "/ˈpɔːtəbəl/", "dễ mang theo"], ["stain", "n", "/steɪn/", "vết bẩn"], ["equipment", "n", "/ɪˈkwɪpmənt/", "thiết bị"], ["experiment", "n", "/ɪkˈsperɪmənt/", "thí nghiệm"], ["laboratory", "n", "/ləˈbɒrətəri/", "phòng thí nghiệm"], ["hardware", "n", "/ˈhɑːdweə(r)/", "phần cứng"], ["software", "n", "/ˈsɒftweə(r)/", "phần mềm"], ["install", "v", "/ɪnˈstɔːl/", "cài đặt, lắp đặt"], ["device", "n", "/dɪˈvaɪs/", "thiết bị"], ["store", "v", "/stɔː(r)/", "lưu trữ"], ["robot vacuum cleaner", "n phr", "/ˈrəʊbɒt ˈvækjuːm ˈkliːnə(r)/", "robot hút bụi"], ["artificial intelligence", "n phr", "/ˌɑːtɪfɪʃəl ɪnˈtelɪdʒəns/", "trí tuệ nhân tạo"], ["helpful", "adj", "/ˈhelpfəl/", "hữu ích"], ["helpless", "adj", "/ˈhelpləs/", "bất lực, không thể tự giúp mình"], ["driverless", "adj", "/ˈdraɪvələs/", "không người lái"], ["self-driving", "adj", "/ˌself ˈdraɪvɪŋ/", "tự lái"], ["voice command", "n phr", "/vɔɪs kəˈmɑːnd/", "lệnh bằng giọng nói"], ["monitor", "v", "/ˈmɒnɪtə(r)/", "theo dõi"], ["e-reader", "n", "/ˈiː riːdə(r)/", "máy đọc sách điện tử"], ["printed book", "n phr", "/ˈprɪntɪd bʊk/", "sách in"], ["feature", "n", "/ˈfiːtʃə(r)/", "tính năng"], ["tablet", "n", "/ˈtæblət/", "máy tính bảng"], ["sensor", "n", "/ˈsensə(r)/", "cảm biến"], ["route", "n", "/ruːt/", "tuyến đường"], ["development", "n", "/dɪˈveləpmənt/", "sự phát triển"], ["challenge", "n", "/ˈtʃælɪndʒ/", "thách thức"], ["safety", "n", "/ˈseɪfti/", "sự an toàn"], ["disabled", "adj", "/dɪsˈeɪbəld/", "khuyết tật"], ["unemployed", "adj", "/ˌʌnɪmˈplɔɪd/", "thất nghiệp"], ["touchscreen", "n", "/ˈtʌtʃskriːn/", "màn hình cảm ứng"], ["recommend", "v", "/ˌrekəˈmend/", "gợi ý, đề xuất"], ["interact with", "v phr", "/ˌɪntərˈækt wɪð/", "tương tác với"], ["three-dimensional", "adj", "/ˌθriː daɪˈmenʃənəl/", "ba chiều"], ["production costs", "n phr", "/prəˈdʌkʃən kɒsts/", "chi phí sản xuất"]], "audio": {}}</script>
+<script>
+'use strict';
+let data;
+const $ = id => document.getElementById(id);
+function element(tag, content, className) {
+  const node = document.createElement(tag);
+  if (content != null) node.textContent = content;
+  if (className) node.className = className;
+  return node;
+}
+function button(label, onClick, className) {
+  const node = element('button', label, className);
+  node.type = 'button';
+  node.addEventListener('click', onClick);
+  return node;
+}
+function link(label, id) {
+  const a = element('a', label);
+  a.href = '#' + id;
+  return a;
+}
+const normalize = value => value.normalize('NFKC').toLowerCase().replace(/[’‘]/g, "'").replace(/[.,!?;:]/g, '').replace(/\s+/g, ' ').trim();
+function say(word, dialect) {
+  if (!('speechSynthesis' in window)) return;
+  const voice = new SpeechSynthesisUtterance(word);
+  voice.lang = dialect;
+  const voices = speechSynthesis.getVoices();
+  const match = voices.find(v => v.lang.toLowerCase() === dialect.toLowerCase());
+  if (match) voice.voice = match;
+  speechSynthesis.cancel();
+  speechSynthesis.speak(voice);
+}
+function sound(word, dialect, label) {
+  const node = button(label, () => say(word,dialect));
+  node.setAttribute('aria-label', 'Nghe ' + word + ' (' + dialect + ')');
+  return node;
+}
+function loadVocabulary(){
+$('count').textContent = data.vocab.length;
+for (const [word,type,ipa,meaning] of data.vocab) {
+  const row = element('tr');
+  for (const value of [word,type,ipa,meaning]) row.append(element('td',value));
+  const controls = element('td');
+  controls.append(sound(word,'en-GB','UK'), document.createTextNode(' '), sound(word,'en-US','US'));
+  row.append(controls); $('vocab').append(row);
+}
+}
+const models = [];
+const blocks = new Map();
+let active = null;
+function initialize() {
+  data = JSON.parse($('unit-data').textContent);
+  loadVocabulary();
+  const menu = $('jump');
+  let group = '';
+  let groupRows;
+  for (const section of data.sections) {
+    const isTest = section.group === 'Kiểm tra';
+    const label = section.label || (isTest ? 'Câu ' + section.items[0].number + '–' + section.items.at(-1).number : 'Ex ' + section.id.slice(2));
+    const model = {section,label,index:0,step:1,drafts:[],results:section.items.map(() => null)};
+    models.push(model);
+    if (section.group !== group) {
+      group = section.group;
+      const heading = element('h3',group);
+      heading.id = 'menu-' + section.id;
+      groupRows = element('div',null,'jump');
+      menu.append(heading,groupRows);
+      $('nav').insertBefore(button(group, () => showMenu(heading)), $('score'));
+    }
+    model.jump = button(label, () => openExercise(model));
+    model.jump.title = section.title;
+    groupRows.append(model.jump);
+  }
+  totals();
+}
+$('unlock').addEventListener('submit', event => {
+  event.preventDefault();
+  if ($('password').value.trim() !== '367') {
+    $('gate-error').textContent = 'Mật khẩu chưa đúng. Vui lòng thử lại.';
+    $('password').focus();
+    return;
+  }
+  $('password').value = '';
+  $('gate').hidden = true;
+  $('workspace').hidden = false;
+  initialize();
+  const match = models.find(m => '#' + m.section.id === location.hash);
+  if (match) openExercise(match);
+});
+for (const method of ['copy','cut','contextmenu','dragstart']) {
+  document.addEventListener(method,event => {
+    if (!$('workspace').hidden && $('workspace').contains(event.target)) event.preventDefault();
+  });
+}
+document.addEventListener('keydown',event => {
+  if (!$('workspace').hidden && (event.ctrlKey || event.metaKey) && ['c','x'].includes(event.key.toLowerCase())) event.preventDefault();
+});
+function showMenu(target = $('menu')) {
+  $('lessons').replaceChildren();
+  $('menu').hidden = false;
+  $('review').hidden = false;
+  active = null;
+  if (location.hash) history.replaceState(null,'',location.href.split('#')[0]);
+  target.scrollIntoView({block:'start'});
+}
+function openExercise(model) {
+  active = model;
+  $('menu').hidden = true;
+  $('review').hidden = true;
+  const article = element('article');
+  article.id = model.section.id;
+  $('lessons').replaceChildren(article);
+  history.replaceState(null,'','#'+article.id);
+  drawExercise(model,article);
+  article.scrollIntoView({block:'start'});
+}
+function media(key) {
+  if (!blocks.has(key)) {
+    const [,encoded] = data.audio[key].split(',');
+    const bytes = Uint8Array.from(atob(encoded),character => character.charCodeAt(0));
+    blocks.set(key, URL.createObjectURL(new Blob([bytes],{type:'audio/mpeg'})));
+  }
+  const player = element('audio');
+  player.controls = true;
+  player.preload = 'metadata';
+  player.playbackRate = 1;
+  player.src = blocks.get(key);
+  player.addEventListener('play', () => {
+    document.querySelectorAll('audio').forEach(other => {
+      if (other !== player) other.pause();
+    });
+  });
+  return player;
+}
+function translation(section, open) {
+  const details = element('details',null,'translation');
+  details.open = open;
+  details.append(element('summary','Bản dịch song ngữ Anh–Việt'));
+  section.bilingual.forEach((paragraph,i) => {
+    details.append(element('h3','Đoạn ' + (i + 1)));
+    paragraph.forEach(([en,vi],j) => {
+      const line = element('div',null,'sentence');
+      line.append(element('div',(j+1) + '. ' + en),element('div',vi,'vi'));
+      details.append(line);
+    });
+  });
+  return details;
+}
+function drawExercise(model, article) {
+  const section = model.section;
+  const listening = Boolean(section.script);
+  const heading = element('div',null,'head');
+  heading.append(element('span',model.label,'tag'),element('h3',section.title));
+  const actions = element('div',null,'action');
+  actions.append(button('Về chọn exercise', () => showMenu()),button('Reset exercise', () => {
+    model.results.fill(null);
+    model.studyDone = false;
+    model.drafts = [];
+    model.index = 0;
+    model.step = 1;
+    totals();
+    drawExercise(model,article);
+  }));
+  const exercise = element('div');
+  const parts = [heading,actions];
+  if (section.illustration) {
+    const pic = element('img');
+    pic.src = section.illustration;
+    pic.alt = 'Hình minh họa trong bài';
+    pic.className = 'exercise-image';
+    parts.push(pic);
+  }
+  if (section.context) parts.push(element('p',section.context,'block'));
+  if (section.reference) {
+    parts.push(translation({bilingual:[section.reference]},false));
+  }
+  if (section.study || Array.isArray(section.words)) {
+    const study = element('div',null,'block');
+    if (section.audio) study.append(media(section.audio));
+    if (section.extraAudio) study.append(media(section.extraAudio));
+    if (Array.isArray(section.words)) {
+      for (const word of section.words) {
+        const line = element('p',null,'pron-row');
+        const label = element('span');
+        label.innerHTML = word;
+        line.append(label,sound(label.textContent,'en-GB','🔊 Nghe'));
+        study.append(line);
+      }
+    } else {
+      for (const [index,[en,vi]] of section.study.entries()) {
+        const line = element('div',null,'sentence');
+        const english = element('div');
+        const underlines = section.underlines?.[index] || [];
+        const tokens = en.split(/(\b)/);
+        if (section.audio === '36' && underlines.length) {
+          const phrase = underlines[0];
+          const start = en.indexOf(phrase);
+          english.append(en.slice(0,start),element('mark',phrase),en.slice(start+phrase.length));
+        } else {
+          for (const token of tokens) english.append(underlines.includes(token) ? element('u',token) : token);
+        }
+        line.append(english,element('div',vi,'vi'));
+        if (section.speech) line.append(sound(en,'en-GB','🔊 Nghe'));
+        study.append(line);
+      }
+    }
+    const done = button(model.studyDone ? '✓ Đã hoàn thành' : 'Đánh dấu đã hoàn thành', () => {
+      model.studyDone = true;
+      done.textContent = '✓ Đã hoàn thành';
+      done.disabled = true;
+      totals();
+    });
+    done.disabled = Boolean(model.studyDone);
+    article.replaceChildren(...parts,study,done);
+    return;
+  }
+  if (listening) {
+    const tabs = element('div',null,'tabs');
+    const step1 = button('Step 1 · Nghe và đọc', () => changeStep(1));
+    const step2 = button('Step 2 · Làm bài', () => changeStep(2));
+    tabs.append(step1,step2);
+    parts.push(tabs);
+    function changeStep(step) {
+      model.step = step;
+      study.hidden = step !== 1;
+      exercise.hidden = step !== 2;
+      if (step === 1) player2.pause();
+      else player1.pause();
+      step1.setAttribute('aria-pressed',String(step === 1));
+      step2.setAttribute('aria-pressed',String(step === 2));
+    }
+    const study = element('div',null,'block transcript');
+    const player1 = media(section.audio);
+    const player2 = media(section.audio);
+    study.append(player1,translation(section,true));
+    exercise.append(player2);
+    parts.push(study);
+    changeStep(model.step);
+  } else if (section.audio) {
+    exercise.append(media(section.audio));
+  }
+  const questions = element('div');
+  if (section.passage) {
+    const grid = element('div',null,'dual');
+    const reading = element('div',null,'pane');
+    reading.tabIndex = 0;
+    reading.setAttribute('aria-label','Bài đọc');
+    reading.append(element('h3','Bài đọc'));
+    for (const paragraph of section.passageHTML) {
+      const block = element('p');
+      block.innerHTML = paragraph;
+      reading.append(block);
+    }
+    if (section.revealTranslation) {
+      if (model.results.every(Boolean)) reading.append(translation(section,false));
+      else exercise.addEventListener('graded',() => reading.append(translation(section,false)),{once:true});
+    } else reading.append(translation(section,false));
+    questions.className = 'pane';
+    questions.tabIndex = 0;
+    questions.setAttribute('aria-label','Câu hỏi');
+    grid.append(reading,questions);
+    exercise.append(grid);
+  } else exercise.append(questions);
+  parts.push(exercise);
+  article.replaceChildren(...parts);
+  if (section.passage || listening) drawBatch(model,questions);
+  else drawQuestion(model,questions);
+}
+function drawBatch(model, questions) {
+  const items = model.section.items;
+  const submitted = model.results.every(Boolean);
+  const cards = items.map((_,i) => makeQuestion(model,i,null,true));
+  const status = element('p',null,'feedback');
+  status.setAttribute('role','status');
+  const action = element('div',null,'action');
+  if (submitted) {
+    status.textContent = 'Kết quả: ' + model.results.filter(r => r.correct).length + '/' + items.length + ' câu đúng.';
+    questions.replaceChildren(status,...cards);
+    questions.scrollTop = 0;
+    status.scrollIntoView({block:'nearest'});
+    return;
+  }
+  const submit = button('Nộp bài', () => {
+    if (model.results.every(Boolean)) return;
+    const firstBlank = items.findIndex((_,i) => !model.drafts[i]?.trim());
+    if (firstBlank !== -1) {
+      status.textContent = 'Hãy trả lời tất cả câu hỏi trước khi nộp.';
+      cards[firstBlank].scrollIntoView({block:'nearest'});
+      cards[firstBlank].querySelector('input, button')?.focus({preventScroll:true});
+      return;
+    }
+    model.results = items.map((q,i) => resultFor(q,model.drafts[i]));
+    totals();
+    questions.closest('article').querySelector('.dual')?.parentElement.dispatchEvent(new Event('graded'));
+    drawBatch(model,questions);
+  },'primary');
+  action.append(submit,status);
+  questions.replaceChildren(...cards,action);
+}
+function resultFor(q,value) {
+  const correct = q.answer !== null &&
+    [q.answer,...(q.alternatives || [])].some(answer => normalize(answer)===normalize(value));
+  return {value,correct};
+}
+function drawQuestion(model, questions) {
+  const section = model.section;
+  const i = model.index;
+  const navigation = element('div',null,'nav-question');
+  const choose = element('select');
+  choose.setAttribute('aria-label','Chọn câu để làm');
+  section.items.forEach((item,j) => {
+    const option = element('option','Câu ' + (item.number ?? j+1) + (model.results[j] ? ' ✓' : ''));
+    option.value = j;
+    choose.append(option);
+  });
+  choose.value = i;
+  choose.onchange = () => move(Number(choose.value));
+  const previous = button('Previous', () => move(i-1));
+  const next = button('Next', () => move(i+1));
+  previous.disabled = i === 0;
+  next.disabled = i === section.items.length - 1;
+  navigation.append(previous,choose,next);
+  questions.replaceChildren(navigation,makeQuestion(model,i,() => {
+    drawQuestion(model,questions);
+    questions.querySelector('.feedback')?.scrollIntoView({block:'nearest'});
+  }));
+  questions.scrollTop=0;
+  function move(to) {
+    model.index=to;
+    drawQuestion(model,questions);
+  }
+}
+function makeQuestion(model, i, onChange, batch = false) {
+  const section = model.section;
+  const q = section.items[i];
+  const selected = model.results[i];
+  const number = q.number ?? i+1;
+  const card = element('div',null,'question');
+  card.setAttribute('aria-label','Câu ' + number);
+  const prompt = element('div',number + '. ', 'qtext');
+  if(q.markup) prompt.insertAdjacentHTML('beforeend',q.prompt || (section.id === 'test8' ? 'Blank (' + number + ')' : ''));
+  else prompt.append(q.prompt);
+  card.append(prompt);
+  if (q.sayword) card.append(sound(q.sayword,'en-GB','🔊 Nghe'));
+  if(q.image) {
+    const pic = element('img'); pic.src=q.image; pic.alt='Hình ' + number; card.append(pic);
+  }
+  if (q.changeNote) {
+    const label = element('label',null,'action');
+    const tick = element('input');
+    tick.type = 'checkbox';
+    tick.checked = Boolean(selected && selected.value !== 'No change');
+    tick.disabled = Boolean(selected);
+    tick.className = 'change-tick';
+    label.append(tick, ' Có thay đổi');
+    card.append(label);
+  }
+  if (section.bank) {
+    const bank = element('details',null,'block');
+    bank.open = true;
+    bank.append(element('summary','Từ và cụm từ cho sẵn'),element('p',section.bank));
+    card.append(bank);
+  }
+  if (q.choices) {
+    const options = element('div',null,'options');
+    const controls = [];
+    for (const [letter, text] of q.choices) {
+      const label = /^[A-D]$/.test(letter) ? letter + '. ' : '';
+      const control = button(label, () => {
+        if (batch) {
+          model.drafts[i] = letter;
+          for (const [key,node] of controls) node.setAttribute('aria-pressed',String(key === letter));
+        } else grade(letter);
+      });
+      controls.push([letter,control]);
+      if (batch) control.setAttribute('aria-pressed',String(letter === (selected?.value ?? model.drafts[i])));
+      control.insertAdjacentHTML('beforeend',text);
+      if (selected) {
+        control.disabled = true;
+        if (letter === q.answer || (selected.correct && letter === selected.value)) control.classList.add('correct');
+        else if (letter === selected.value) control.classList.add('wrong');
+      }
+      if (section.pronounce) {
+        const cell = element('span',null,'pron-row');
+        const word = text.replace(/<[^>]+>/g,'').split(' /')[0];
+        cell.append(control,sound(word,'en-GB','🔊'));
+        options.append(cell);
+      } else options.append(control);
+    }
+    card.append(options);
+  } else if (q.tokens) {
+    const answer = element('div',null,'answer-row');
+    const pool = element('div',null,'options');
+    card.append(answer,pool);
+    const used = [];
+    function renderTokens() {
+      answer.replaceChildren(...used.map(index => button(q.tokens[index], () => {
+        used.splice(used.indexOf(index),1);
+        renderTokens();
+      })));
+      pool.replaceChildren(...q.tokens.map((token,index) => {
+        const node=button(token, () => {used.push(index);renderTokens();});
+        node.disabled=used.includes(index);
+        return node;
+      }));
+      check.disabled=used.length!==q.tokens.length;
+    }
+    const check=button('Check', () => grade(used.map(index => q.tokens[index]).join(' ')),'primary');
+    if (selected) answer.append(selected.value);
+    else {card.append(check);renderTokens();}
+  } else if (q.blanks) {
+    const form = element('form');
+    const values = selected?.value.split('; ') || [];
+    const fields = q.blanks.map((_,slot) => {
+      const field = element('input');
+      field.required = true;
+      field.autocomplete = 'off';
+      field.lang = 'en';
+      field.setAttribute('aria-label','Chỗ trống ' + (slot + 1));
+      if (selected) {
+        field.value = values[slot] || '';
+        field.readOnly = true;
+      }
+      const label = element('label','Ô ' + (slot + 1) + ' ');
+      label.append(field);
+      form.append(label,document.createTextNode(' '));
+      return field;
+    });
+    if (!selected) form.append(element('button','Check','primary'));
+    form.addEventListener('submit',event => {
+      event.preventDefault();
+      const values = fields.map(field => field.value.trim());
+      if (values.every(Boolean)) grade(values.join('; '));
+    });
+    card.append(form);
+  } else {
+    const form = element('form');
+    const field = element(section.open ? 'textarea' : 'input');
+    const tick = q.changeNote ? card.querySelector('.change-tick') : null;
+    field.required = !tick || tick.checked;
+    if (tick && !selected) {
+      field.hidden = !tick.checked;
+      tick.addEventListener('change', () => {
+        field.hidden = !tick.checked;
+        field.required = tick.checked;
+        if (tick.checked) field.focus();
+      });
+    }
+    field.lang = 'en';
+    field.autocomplete = 'off';
+    field.setAttribute('aria-label','Đáp án câu ' + number);
+    if(q.prefix && !selected) form.append(element('b',q.prefix + ' '));
+    form.append(field);
+    if(section.open) field.rows = q.wordcount ? 7 : 4;
+    if (q.wordcount) {
+      const words = element('small','0 từ');
+      field.oninput = () => words.textContent = (field.value.trim().match(/\S+/g) || []).length + ' từ';
+      form.append(words);
+    }
+    if (selected) {
+      field.value = selected.value;
+      field.oninput?.();
+      field.readOnly=true;
+    } else if (batch) {
+      field.value = model.drafts[i] ?? '';
+      field.addEventListener('input', () => model.drafts[i] = field.value);
+      form.addEventListener('submit', event => event.preventDefault());
+    } else {
+      const check=element('button',section.open ? 'Nộp bài' : 'Check','primary');
+      form.append(document.createTextNode(' '),check);
+      form.addEventListener('submit',event => {
+        event.preventDefault();
+        const value=tick && !tick.checked ? 'No change' : field.value.trim();
+        if(!value) return;
+        const leading=q.prefix && !resultFor(q,value).correct && !normalize(value).startsWith(normalize(q.prefix)+' ');
+        grade(leading ? q.prefix + ' ' + value : value);
+      });
+    }
+    card.append(form);
+  }
+  const helpers=element('div',null,'action');
+  if (q.hint && !selected) {
+    const hint=element('p',null,'note');
+    hint.hidden=true;
+    helpers.append(button('HINT',() => {
+      hint.textContent=q.hint;
+      hint.hidden=!hint.hidden;
+    }),hint);
+  }
+  if (!batch) {
+    helpers.append(button('Reset câu',() => {
+      model.results[i]=null;
+      totals();
+      onChange();
+    }));
+    card.append(helpers);
+  }
+  if (selected) {
+    const feedback=element('div',null,'feedback');
+    feedback.setAttribute('role','status');
+    if (section.open) {
+      const sample=element('details',null,'block');
+      sample.append(element('summary','Xem bài mẫu'),element('div',q.sample,'block'));
+      feedback.append(sample);
+    } else {
+      const option=q.choices?.find(([key])=>key===q.answer)?.[1];
+      let key=option ? option.replace(/<[^>]+>/g,'') : q.answer;
+      if(q.correction) key+=' → '+q.correction;
+      feedback.append(element('strong',(selected.correct?'✓ Đúng':'✗ Chưa đúng')+' · '+key,selected.correct?'':'bad'));
+      feedback.append(element('p',q.reason),element('p','Nghĩa tiếng Việt: '+q.vi,'vi'));
+      if(q.evidence) {
+        const [position,en,vi]=q.evidence;
+        const quote=element('div',null,'note');
+        quote.append(element('b',(section.script?'Trong lời thoại · ':'Trong bài đọc · ')+position),element('p',en),element('p',vi,'vi'));
+        feedback.append(quote);
+      }
+    }
+    card.append(feedback);
+  }
+  return card;
+  function grade(value) {
+    if(model.results[i]) return;
+    model.results[i]=resultFor(q,value);
+    totals();
+    onChange();
+  }
+}
+function totals() {
+  const max=models.reduce((sum,m)=>sum+(m.section.open?0:m.results.length),0);
+  const correct=models.reduce((sum,m)=>sum+m.results.filter(r=>r?.correct).length,0);
+  const answered=models.reduce((sum,m)=>sum+m.results.filter(Boolean).length,0);
+  $('score').textContent=correct+'/'+max+' điểm';
+  $('totals').textContent=correct+'/'+max+' điểm · Đã trả lời '+answered+' câu.';
+  for(const m of models) m.jump.classList.toggle('done',m.studyDone || (m.results.length > 0 && m.results.every(Boolean)));
+}
+$('resetAll').onclick=() => {
+  if (!window.confirm('Xóa toàn bộ câu trả lời và điểm để làm lại?')) return;
+  for(const m of models) {m.results.fill(null);m.drafts=[];m.index=0;m.step=1;m.studyDone=false;}
+  totals();
+  if(active) openExercise(active);
+};
+$('email').onclick=() => {
+  const email=$('teacher');
+  if (!email.value.trim() || !email.checkValidity()) {
+    $('status').textContent='Nhập địa chỉ email của giáo viên để tạo thư.';
+    email.focus();
+    return;
+  }
+  const summary=models.map(m=>{
+    const answered=m.results.filter(Boolean).length;
+    const correct=m.results.filter(r=>r?.correct).length;
+    return m.section.group+' · '+m.label+' — '+(m.section.open ? answered+'/'+m.results.length+' câu tự luyện' : m.results.length ? correct+'/'+m.results.length+' đúng ('+answered+' đã làm)' : m.studyDone ? 'Đã hoàn thành' : 'Chưa hoàn thành');
+  });
+  const body=['Họ tên: '+$('student').value,'Lớp: '+$('classroom').value,$('totals').textContent,...summary].join('\n');
+  location.href='mailto:'+encodeURIComponent(email.value.trim())+'?subject='+encodeURIComponent('Kết quả SBT Unit 5 – Inventions')+'&body='+encodeURIComponent(body);
+};
+
+</script>
+</body>
+</html>
